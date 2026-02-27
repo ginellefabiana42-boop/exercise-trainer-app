@@ -3,7 +3,7 @@ import { useState, useEffect } from "react";
 function DurationExercise({ name }) {
   const [time, setTime] = useState(0); // time in millisenconds
   const [running, setRunning] = useState(false);
-
+ 
   useEffect(() => {
     let interval;
     if (running) {
