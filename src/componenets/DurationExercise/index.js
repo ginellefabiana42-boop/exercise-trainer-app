@@ -10,7 +10,7 @@ function DurationExercise({ name }) {
       interval = setInterval(() => {
         setTime((prevTime) => prevTime + 10); // Updating every 10ms
       }, 10);
-    } else {
+    } else { 
       clearInterval(interval);
     }
     return () => clearInterval(interval);
